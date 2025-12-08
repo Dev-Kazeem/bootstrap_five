@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+      <title>E-BOOK WEBSITE</title>
+      <style>
+        section{
+            padding: 60px 0;
+        }
+     </style>
+</head>
+<body>
+   
+    
+    <!-- navbar -->
+     <nav class="navbar navbar-expand-md  navbar-light">
+        <div class="container-xxl">
+            <a href="# introl" class="navbar-brand">
+                <span class="fw-bold text-secondary">
+                   <i class="bi bi-book-half"></i>
+                   Binary Tech
+                </span>
+            </a>
+            <!--toggle button for mobile nav -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false" aria-label="toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+               <!--navbar links--> 
+               <div class="collapse navbar-collapse justify-content-end align-center" id="main-nav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="#topics" class="nav-link">About the Coder</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#reviews" class="nav-link">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Get in Touch</a>
+                    </li>
+                    <li class="nav-item d-md-none ">
+                        <a href="#pricings" class="nav-link">Pricing</a>
+                    </li>
+                    <li class="nav-item m-2 d-none d-md-inline ">
+                        <a href="#pricings" class="btn btn-secondary">Buy Now</a>
+                    </li>
+                </ul>
+               </div>
+
+        </div>
+     </nav>
+
+    
+
+    <!-- main image & intro text -->
+     <section id="intro">
+        <div class="container-lg">
+            <div class="row justify-content-center align-items-center">
+                <div class="col-md-5 text-center text-md-start">
+                    <h1>
+                        <div class="display-2">Black-Belt</div>
+                        <div class="display-5 text-muted">Your Coding Skills </div>
+                    </h1>
+                    <p class="lead my-4 text-muted">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <a href="#pricings" class="btn btn-secondary btn-lg">Buy Now</a>
+                    <!-- open siderbar / offcanvas-->
+                     <a href="#sidebar" class="d-block mt-3" data-bs-toggle="offcanvas" role="button" aria-controls="sidebar">Explore my other code Courses</a>
+                </div>        
+                <div class="col-md-5 text-center d-none d-md-block">                              <!--tooltip-->         
+                    <span class="tt" data-bs-placement="bottom" title="Kzee the Coder">
+                       <img class="img-fluid" width="300" height="150" src="image/men.jpg" alt="the Coder ">
+                    </span>          
+                     
+                </div>    
+            </div>
+        </div>
+        
+     </section>
+
+    
+    <!-- princing plans  -->
+     <section id="pricings" class="bg-light mt-5">
+        <div class="container-lg">
+            <div class="text-center">
+                <h2>Pricing plans</h2>
+                <p class="lead text-muted">Choose a pricing plan to suit you.</p>
+            </div>
+            <div class="row my-5 align-items justify-content-center g-0">
+                <div class="col-8 col-lg-4 col-xl-3">
+                    <div class="card border-0">
+                        <div class="card-body text-center py-4">
+                            <h4 class="card-title">Starter Edition</h4>
+                             <p class="lead card-subtitle">eBook download only</p>
+                             <p class="display-5 my-4 text-primary fw-bold">$12.99</p>
+                             <p class="card-text mx-5 text-muted d-none d-lg-block">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                             <a href="#" class="btn btn-outline-primary btn-lg mt-3">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+              <div class="col-9 col-lg-4">
+                <div class="card border-primary border-2">
+                    <div class="card-header text-center text-primary">Most Pupolar</div>
+                    <div class="card-body text-center py-5">
+                        <h4 class="card-title">Complete Edition</h4>
+                        <p class="lead card-subtitle">eBook download & all updates</p>
+                        <p class="display-4 my-4 text-primary fw-bold">$18.99</p>
+                        <p class="card-text mx-5 text-muted d-none d-lg-block">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                        <a href="#" class="btn btn-outline-primary btn-lg mt-3">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            
+                 <div class="col-8 col-lg-8 col-xl-3">
+                    <div class="card border-0">
+                        <div class="card-body text-center py-4">
+                            <h4 class="card-title">Ultimate Edition</h4>
+                             <p class="lead card-subtitle">download,updates & extras
+                                 </p>
+                             <p class="display-5 my-4 text-primary fw-bold">$24.99</p>
+                             <p class="card-text mx-5 text-muted d-none d-lg-block">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                             <a href="#" class="btn btn-outline-primary btn-lg mt-3">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+
+<!--topics at a glance -->
+<section id="topics">
+  <div class="cotainer-md">
+     <div class="text-center">
+        <h2>Inside the Coding</h2>
+        <p class="lead text-muted">A quick glance at the topic you will learn</p>
+        <div class="row my-5 g-5 justtify-content-around align-items-center">
+            <div class="col-6 col-lg-4 ">
+                <img class="img-fluid " width="230" height="130" src="image/men.jpg" alt="the Coder ">
+            </div>
+            <div class="col-lg-6">
+            <!-- accordion -->
+             <div class="accordion" id="chapters">
+               <div class="accordion-item">
+                <h2 class="accordion-header" id="heading-1">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#chapter-1" aria-expanded="true" aria-controls="chapter-1"> chapter 1 - Your First Web Page
+                    </button>
+                </h2>
+                <div id="chapter-1" class="accordion-collapse collapse show" aria-labelledby="heading-1" data-bs-parent="#chapters">
+                    <div class="accordion-body">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Distinctio mollitia quo deserunt numquam eveniet fuga quae, officiis, quia ullam expedita corrupti laboriosam iste doloribus totam consectetur eligendi! Recusandae, voluptates aspernatur.</p> 
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Culpa impedit hic aspernatur totam, quas odit error maiores dicta! Vero, repudiandae?
+
+                        </p>
+                    </div>
+                </div>
+               </div> 
+               <div class="accordion-item">
+                <h2 class="accordion-header" id="heading-2">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#chapter-2" aria-expanded="false" aria-controls="chapter-2"> chapter 2 - Mastering CCS
+                    </button>
+                </h2>
+                <div id="chapter-2" class="accordion-collapse collapse" aria-labelledby="heading-2" data-bs-parent="#chapters">
+                    <div class="accordion-body">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam, distinctio deserunt. Cumque repellat animi exercitationem modi tempora tenetur, minima, assumenda, optio eum earum libero accusantium aut error id nostrum dolorum.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum laboriosam sed quisquam amet labore deleniti harum odio, maiores nisi nam!
+                        </p>
+                    </div>
+                </div>
+               </div>
+               <div class="accordion-item">
+                <h2 class="accordion-header" id="heading-3">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#chapter-3" aria-expanded="false" aria-controls="chapter-3"> chapter 3 - the power of javascript
+                    </button>
+                </h2>
+                <div id="chapter-3" class="accordion-collapse collapse" aria-labelledby="heading-3" data-bs-parent="#chapters">
+                    <div class="accordion-body">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam, distinctio deserunt. Cumque repellat animi exercitationem modi tempora tenetur, minima, assumenda, optio eum earum libero accusantium aut error id nostrum dolorum.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum laboriosam sed quisquam amet labore deleniti harum odio, maiores nisi nam!
+                        </p>
+                    </div>
+                </div>
+               </div>
+                <div class="accordion-item">
+                <h2 class="accordion-header" id="heading-4">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#chapter-4" aria-expanded="false" aria-controls="chapter-4"> chapter 4 - Storing Data ( Firstbase Databases)
+                    </button>
+                </h2>
+                <div id="chapter-4" class="accordion-collapse collapse" aria-labelledby="heading-4" data-bs-parent="#chapters">
+                    <div class="accordion-body">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam, distinctio deserunt. Cumque repellat animi exercitationem modi tempora tenetur, minima, assumenda, optio eum earum libero accusantium aut error id nostrum dolorum.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum laboriosam sed quisquam amet labore deleniti harum odio, maiores nisi nam!
+                        </p>
+                    </div>
+                </div>
+               </div>
+                <div class="accordion-item">
+                <h2 class="accordion-header" id="heading-5">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#chapter-5" aria-expanded="false" aria-controls="chapter-5"> chapter 4 - User Authantication
+                    </button>
+                </h2>
+                <div id="chapter-5" class="accordion-collapse collapse" aria-labelledby="heading-5" data-bs-parent="#chapters">
+                    <div class="accordion-body">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam, distinctio deserunt. Cumque repellat animi exercitationem modi tempora tenetur, minima, assumenda, optio eum earum libero accusantium aut error id nostrum dolorum.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum laboriosam sed quisquam amet labore deleniti harum odio, maiores nisi nam!
+                        </p>
+                    </div>
+                </div>
+               </div>
+             </div>
+         </div>
+        </div>
+     </div>
+  </div>
+</section>
+
+<!-- reviews list -->
+<section id="reviews" class="bg-light">
+   <div class="container-lg">
+    <div class="text-center mb-5">
+        
+             <h2><i class="bi bi-stars" ></i>Code reviews</h2>
+        <p class="lead">what my student said about the coding</p>
+    </div>
+    <div class="text-start">
+        <div class="row justify-content-center">
+            <di class="col-lg-8">
+                <div class="list-group">
+                    <div class="list-group-item py-3">
+                        <div class="pb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h5 class="mb-1">A must By for every aspirant web dev</h5>
+                        <p class="mb-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente quisquam, cum nisi cupiditate iure, assumenda ipsam eum velit placeat nemo quae quas! Quos itaque nihil aut nulla repellendus rerum odit?</p>
+                        <small>Review by Kazeem </small>
+                    </div>
+                    <div class="list-group-item py-3">
+                         <div class="pb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h5 class="mb-1">A must By for every aspirant web dev</h5>
+                        <p class="mb-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente quisquam, cum nisi cupiditate iure, assumenda ipsam eum velit placeat nemo quae quas! Quos itaque nihil aut nulla repellendus rerum odit?</p>
+                        <small>Review by Kazeem </small>
+                    </div>
+                    <div class="list-group-item py-3">
+                         <div class="pb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h5 class="mb-1">A must By for every aspirant web dev</h5>
+                        <p class="mb-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente quisquam, cum nisi cupiditate iure, assumenda ipsam eum velit placeat nemo quae quas! Quos itaque nihil aut nulla repellendus rerum odit?</p>
+                        <small>Review by Kazeem </small>
+                    </div>
+                    <div class="list-group-item py-3">
+                         <div class="pb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h5 class="mb-1">A must By for every aspirant web dev</h5>
+                        <p class="mb-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente quisquam, cum nisi cupiditate iure, assumenda ipsam eum velit placeat nemo quae quas! Quos itaque nihil aut nulla repellendus rerum odit?</p>
+                        <small>Review by Kazeem </small>
+                    </div>
+                    <div class="list-group-item py-3">
+                         <div class="pb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+                        <h5 class="mb-1">A must By for every aspirant web dev</h5>
+                        <p class="mb-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente quisquam, cum nisi cupiditate iure, assumenda ipsam eum velit placeat nemo quae quas! Quos itaque nihil aut nulla repellendus rerum odit?</p>
+                        <small>Review by Kazeem </small> 
+                    </div>
+
+                </div>
+            </di>
+        </div>
+    </div>
+   </div>
+</section>
+
+<!--contact form -->
+<!-- form-control, form-label, form-select, input-group, input-group-text -->
+<section id="contact">
+  <div class="container-lg">
+    <div class="text-center">
+        <h2>Get in Touch</h2>
+        <p class="lead">Question to ask? Fill out the form to contact me directly...</p>
+    </div>
+    <div class="row justify-content-center my-5" >
+        <div class="col-lg-6">
+            <form>
+                <label for="email" class="form-label">Email Address:</label>
+                <div class="mb-4 input-group">
+                    <span class="input-group-text">
+                        <i class="bi bi-envelope-fill"></i>
+                    </span>
+                <input type="email" class="form-control" placeholder="e.g.Kazeem@example.com">
+                <!-- tooltip -->
+                 <span class="input-group-text">
+                    <span class="tt" data-bs-placement="bottom" title="Enter an email address we can reply to.">
+                        <i class="bi bi-question-circle text-muted"></i>
+                    </span>
+                   </span> 
+                </div>
+
+
+                <label for="name" class="form-label">Name:</label>
+               <div class="mb-4 input-group">
+                    <span class="input-group-text">
+                        <i class="bi bi-person-fill"></i>
+                    </span>
+                <input type="text" class="form-control" id="name" placeholder="e.g.Kazeem">
+                <!--tooltip -->
+                 <span class="input-group-text">
+                    <span class="tt" data-bs-placement="bottom" title="Pretty self explanatory really...">
+                        <i class="bi bi-question-circle text-muted"></i>
+                    </span>
+                 </span>
+               </div>
+
+
+                <label for="subject" class="form-label">What is your Question about?</label>
+                 <div class="input-group mb-4 ">
+                     <span class="input-group-text">
+                        <i class="bi bi-chat-right-dots-fill"></i>
+                    </span>
+                   <select  id="subject" class="form-select">
+                    <option value="pricing" selected>Pricing query</option>
+                    <option value="content">Content query</option>
+                    <option value="other">Other query</option>
+                   </select>
+                 </div>
+               
+                <div class="form-floating mb-4 mt-5">
+                <textarea id="query"
+                 class="form-control" style="height: 140px"></textarea>
+                 <label for="query">Your query...</label>
+                 </div>
+
+                 <div class="mb-4 text-center">
+                    <button type="submit" class="btn btn-secondary">Submit</button>
+                 </div>
+            </form>
+        </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- get update / modal trigger -->
+ <section class="bg-light">
+    <div class="container">
+        <div class="text-center">
+            <h2>Stay in The Loop</h2>
+            <p class="lead">Get The latest Updates as they happen...</p>
+        </div>
+    </div>
+    <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+            <p class="text-muted my-4">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Reprehenderit ea consequuntur necessitatibus quidem quod beatae veniam aspernatur dolores saepe minus. Nesciunt sunt numquam, assumenda beatae nam ut odio dicta! Earum! Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint ex corporis nesciunt ab numquam nisi fugiat magni consectetur dignissimos quis!</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="@reg-modal">
+                Register for Updates
+            </button>
+        </div>
+    </div>
+ </section>
+
+
+<!-- modal itself -->
+ <div class="modal fade" id="reg-modal" tabindex="-1" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modal-title"> Get The Latest Updates</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="close"></button>
+            </div>
+            <div class="modal-body">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non cupiditate, praesentium eum architecto similique iure placeat accusamus odit assumenda tenetur a unde rerum repudiandae aliquam.</p>
+                <label for="modal-email" class="form-label">Your Home Address:</label>
+                <input type="email" class="form-control" id="modal-email" placeholder="e.g.Kazeem@example.com">
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary">Submit</button>
+            </div>
+        </div>
+    </div>
+ </div>
+
+ <!-- Offcanvas-->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="sidebar" aria-labelledby="sidebar-label">
+    <div class="offcanvas-header">
+        <h1 class="offcanvas-title" id="sidebar-label">my other courses</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="close"></button>
+    </div>
+    <div class="offcanvas-body">
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eveniet alias nisi quisquam tenetur obcaecati. Assumenda sed minima vel modi unde. Aspernatur necessitatibus totam, debitis vero quidem repudiandae et consequatur ad.</p>
+
+        <!-- Dropdown-->
+         <div class="dropdown mt-3">
+            <button class="btn btn-secondary dropdown-toggle" type="button" id="code-dropdown" data-bs-toggle="dropdown">
+                 Choose a course  
+            </button>
+            <ul class="dropdown-menu" aria-labelledby="code-dropdown">
+                <li><a href="#"  class="dropdown-item"></a>Become A React Superhero</li>
+                <li><a href="#"  class="dropdown-item"></a>Become A Python Star</li>
+                <li><a href="#"  class="dropdown-item"></a>Become A Django Expert</li>
+            </ul>
+         </div>
+    </div>
+  </div>
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> </script>
+     <script>
+        const tooltips = document.querySelectorAll('tt')
+        tooltips.forEach(t =>{
+               new bootstrap.Tooltips(t)
+        })
+     </script>
+</body>
+</html>
